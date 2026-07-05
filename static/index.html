@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Libro Mayor · Normalización de Transacciones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="ledger-header">
+    <span class="ledger-header__mark">§</span>
+    <div>
+      <h1>Libro Mayor</h1>
+      <p class="subtitle">Normalización y auditoría de transacciones multifuente</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpi-row" id="kpiRow" aria-label="Métricas generales">
+      <p class="kpi-loading">Cargando métricas…</p>
+    </section>
+
+    <section class="panel" aria-label="Desglose de errores">
+      <h2 class="panel__title">Motivos de rechazo</h2>
+      <div id="errorBreakdown" class="error-breakdown">
+        <p class="kpi-loading">Cargando…</p>
+      </div>
+    </section>
+
+    <section class="filter-bar" aria-label="Filtros">
+      <div class="filter-group">
+        <label for="filterStatus">Estado</label>
+        <select id="filterStatus"><option value="">Todos</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterCurrency">Moneda</label>
+        <select id="filterCurrency"><option value="">Todas</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterSource">Fuente</label>
+        <select id="filterSource"><option value="">Todas</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="filterValid">Validez</label>
+        <select id="filterValid">
+          <option value="">Todas</option>
+          <option value="true">Solo válidas</option>
+          <option value="false">Solo inválidas</option>
+        </select>
+      </div>
+      <button id="resetFilters" class="btn-reset" type="button">Limpiar filtros</button>
+    </section>
+
+    <section class="table-wrap">
+      <table class="ledger-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Fuente</th>
+            <th class="num">Monto</th>
+            <th>Moneda</th>
+            <th>Estado</th>
+            <th>Fecha</th>
+            <th>Validez</th>
+            <th>Detalle</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <p class="empty-state" id="emptyState" hidden>No hay transacciones que calcen con estos filtros.</p>
+      <p class="row-count" id="rowCount"></p>
+    </section>
+  </main>
+
+  <footer class="ledger-footer">
+    <p>Datos leídos y normalizados en cada consulta desde <code>data/transacciones_fuente.json</code>, vía la API de Flask (<code>/api/transactions</code>, <code>/api/metrics</code>).</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

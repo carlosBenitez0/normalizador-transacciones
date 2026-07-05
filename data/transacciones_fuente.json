@@ -1,0 +1,26 @@
+[
+  {"tx_id": "POS-0001", "value": "150.50", "curr": "USD", "state": "aprobada", "ts": "10/01/2025"},
+  {"tx_id": "POS-0002", "value": "89.99", "curr": "usd", "state": "pendiente", "ts": "11/01/2025"},
+  {"tx_id": "POS-0003", "value": "42.00", "curr": "eur", "state": "reembolsada", "ts": "12/01/2025"},
+  {"tx_id": "POS-0004", "value": "abc", "curr": "USD", "state": "aprobada", "ts": "13/01/2025"},
+  {"tx_id": "POS-0005", "value": "60.00", "curr": "XXX", "state": "aprobada", "ts": "14/01/2025"},
+  {"tx_id": "POS-0006", "value": "15.00", "curr": "USD", "state": "misteriosa", "ts": "15/01/2025"},
+  {"tx_id": "POS-0007", "value": "75.25", "curr": "USD", "state": "fallida", "ts": "2025/13/45"},
+
+  {"transaction_id": "PG-1001", "amount_cents": 15050, "currency_code": "usd", "status": "approved", "created_at": "2025-01-10T14:23:00Z"},
+  {"transaction_id": "PG-1002", "amount_cents": 8999, "currency_code": "USD", "status": "pending", "created_at": "2025-01-11T09:05:00Z"},
+  {"transaction_id": "PG-1003", "amount_cents": 5000, "currency_code": "eur", "status": "declined", "created_at": "2025-01-12T18:40:00Z"},
+  {"transaction_id": "PG-1004", "amount_cents": -2000, "currency_code": "usd", "status": "approved", "created_at": "2025-01-13T11:11:00Z"},
+  {"transaction_id": "PG-1005", "amount_cents": null, "currency_code": "usd", "status": "approved", "created_at": "2025-01-14T10:00:00Z"},
+  {"transaction_id": "PG-1006", "amount_cents": 12000, "currency_code": "usd", "status": "approved", "created_at": "14-01-2025"},
+  {"transaction_id": "PG-1007", "amount_cents": 3000, "currency_code": "usd", "status": "cancelled", "created_at": "2025-01-15T08:00:00Z"},
+
+  {"id": "BT-500", "amount": 150.5, "currency": "USD", "status": "completed", "date": "2025-01-10"},
+  {"id": "BT-501", "amount": 320.0, "currency": "MXN", "status": "completed", "date": "2025-01-11"},
+  {"id": "BT-502", "amount": 0, "currency": "USD", "status": "completed", "date": "2025-01-12"},
+  {"id": "BT-503", "amount": 45.75, "currency": "pesos", "status": "pendiente", "date": "2025-01-13"},
+  {"id": "", "amount": 99.99, "currency": "EUR", "status": "completed", "date": "2025-01-14"},
+  {"id": "BT-505", "amount": 210.0, "currency": "EUR", "status": "refunded", "date": "2025-01-15"},
+
+  {"folio": "X-9999", "cantidad": "77.00", "tipo_moneda": "USD", "estatus": "ok", "fecha_evento": "2025-01-16"}
+]

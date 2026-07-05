@@ -1,0 +1,44 @@
+{
+  "currency_map": {
+    "usd": "USD",
+    "us$": "USD",
+    "dolares": "USD",
+    "dólares": "USD",
+    "eur": "EUR",
+    "euros": "EUR",
+    "mxn": "MXN",
+    "pesos": "MXN",
+    "pesos mexicanos": "MXN"
+  },
+
+  "status_map": {
+    "aprobada": "completed",
+    "aprobado": "completed",
+    "approved": "completed",
+    "completed": "completed",
+    "completada": "completed",
+    "ok": "completed",
+
+    "pendiente": "pending",
+    "pending": "pending",
+    "en proceso": "pending",
+
+    "fallida": "failed",
+    "fallido": "failed",
+    "failed": "failed",
+    "declined": "failed",
+    "rechazada": "failed",
+
+    "reembolsada": "refunded",
+    "reembolso": "refunded",
+    "refunded": "refunded"
+  },
+
+  "date_formats": [
+    "%d/%m/%Y",
+    "%Y-%m-%dT%H:%M:%SZ",
+    "%Y-%m-%d"
+  ],
+
+  "supported_currencies": ["USD", "EUR", "MXN"]
+}
